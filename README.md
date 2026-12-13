@@ -1,19 +1,6 @@
 # Munca la distanță, sprijinul managerial și sănătatea la locul de muncă în România și în UE
 
-Autoare: Jemna Catalina
-
 ## Conținut
-
-```
-lucrare/
-  research_paper_EN.docx      versiunea în engleză, pentru publicare (7 pagini)
-  lucrare_RO_final.docx       versiunea finală în română (fără evidențieri)
-cod/
-  analiza_telemunca.py        scriptul complet de analiză
-  data/
-    EUROSTAT_lfst_hhwahty$defaultview_spreadsheet.xlsx   seria Eurostat 2016–2025
-  rezultate/                  ieșirile scriptului
-```
 
 ## Ce fișier corespunde cărui element din lucrare
 
@@ -38,16 +25,6 @@ Interacțiunea exploratorie (OR = 0,88; IC 95% 0,77–1,00; p = 0,054; n = 13.70
 3. Din folderul `cod/`, rulează: `python analiza_telemunca.py`
    Tabelele și figura se salvează în `cod/rezultate/`.
 
-Pentru un test rapid fără date reale: `python analiza_telemunca.py --demo` (date sintetice, rezultate fără semnificație).
-Atenție: modul demo scrie fișiere sintetice în `data/`. Șterge-le înainte de rularea pe datele reale,
-altfel scriptul folosește fișierul sintetic de indicatori.
-
-Limba etichetelor din Figura 1 se alege din script: `LIMBA_FIGURA = "en"` sau `"ro"`.
-
-## Date care NU sunt incluse
-
-Microdatele EWCTS 2021 nu sunt incluse, pentru că licența UK Data Service nu permite redistribuirea lor.
-Se obțin de la UK Data Service (SN 9026): https://doi.org/10.5255/UKDA-SN-9026-3
 
 ## Mediul de calcul
 
